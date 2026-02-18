@@ -16,7 +16,7 @@ jobs:
       - name: Install dependencies
         run: bun i
       - name: Run Trivy scanner on fs
-        uses: aquasecurity/trivy-action@0.32.0
+        uses: aquasecurity/trivy-action@0.34.0
         with:
           scan-type: 'fs'
           scan-ref: '.'
